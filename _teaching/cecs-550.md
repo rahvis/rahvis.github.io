@@ -1,11 +1,11 @@
 ---
-title: "CECS 550 - Pattern Recognition "
+title: "CECS 550 - Pattern Recognition"
 collection: teaching
 type: "Graduate Course"
 permalink: /teaching/cecs-550
-venue: "California State University Long Beach "
+venue: "California State University, Long Beach"
 semester: "Spring 2023"
-location: "California, Long Beach"
+location: "Long Beach, California"
 ---
 
 General concepts of pattern recognition and trainable classifiers, decision theory, supervised learning, non-parametric techniques, rule-based systems and neural networks.
